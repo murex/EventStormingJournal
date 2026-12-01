@@ -12,7 +12,7 @@ github-repo: murex/EventStormingJournal
 cover-image: "imgs/cover.jpg"
 description: "This mini e-book is a step by step guide that will successfully lead you through your first Event Storming!"
 ---
-![TODO: Cover image caption](./imgs/cover.jpg)
+![Cover art by [Ulises Studio](https://www.ulises.studio/)](./imgs/cover.jpg)
 
 # Why this book? {-}
 
@@ -36,6 +36,7 @@ You are reading:
 
 **latest (unreleased)**
 
+- New cover, with art by Ulises Studio
 - Answer "Isn't it risky to outsource a critical supportive component?" in the Big Picture part
 - Move the FAQ from the Tips part to an appendix
 - Add conclusion chapter "Don't Snooze Your First Event Storming"

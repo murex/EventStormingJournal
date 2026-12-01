@@ -8,6 +8,16 @@ author_profile: true
 
 This blog is progressively converted into a book that you can download at the bottom of this page.
 
+{% assign figure_path="/imgs/1h-event-storming-book/cover.jpg" | absolute_url %}
+
+{% assign figure_alt="Cover of The 1 hour Event Storming book: a group of people facing a wall covered with sticky notes" %}
+
+{% capture figure_caption %}
+Cover art by [Ulises Studio](https://www.ulises.studio/)
+{% endcapture %}
+
+{% include figure image_path=figure_path alt=figure_alt caption=figure_caption %}
+
 # Backcover
 
 Close collaboration between business and tech is great on paper... but how do you do it, concretely?
