@@ -3,6 +3,14 @@
 set -e
 
 VERSION=$1
+if ! echo "$VERSION" | grep -Eq '^v[0-9]+\.[0-9]+\.[0-9]+$'; then
+  echo "Usage: $0 vX.Y.Z (got '$VERSION')" >&2
+  exit 1
+fi
+if git rev-parse --quiet --verify "refs/tags/$VERSION" >/dev/null; then
+  echo "Tag '$VERSION' already exists" >&2
+  exit 1
+fi
 VERSION_LATEST="latest (unreleased)"
 VERSION_AND_DATE="$VERSION (`date`)"
 export VERSION_LATEST VERSION_AND_DATE
