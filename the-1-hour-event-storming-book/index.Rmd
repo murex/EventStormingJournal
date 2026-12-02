@@ -34,6 +34,10 @@ And guess what? It even contains drawings! Start reading now, and in 1 hour, you
 
 You are reading:
 
+**latest (unreleased)**
+
+- ...
+
 **v0.5.0 (Wed Dec  2 06:29:08 CET 2026)**
 
 - New cover, with art by Ulises Studio
